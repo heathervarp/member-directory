@@ -15,7 +15,7 @@
     "lng": null
   },
   {
-    "id": 98,
+    "id": 97,
     "type": "Distributor & Manufacturer",
     "name": "ABC Supply Company, Inc.",
     "logo": "",
@@ -172,21 +172,6 @@
     "lng": -79.1686446
   },
   {
-    "id": 97,
-    "type": "Distributor & Manufacturer",
-    "name": "Atlas Roofing Corporation",
-    "logo": "",
-    "phone": "(804) 402-8040",
-    "website": "www.atlasroofing.com",
-    "serviceArea": [
-      "Statewide"
-    ],
-    "city": "Mineral",
-    "description": "Manufacturer of asphalt shingles and accessories.",
-    "lat": 39.5685869,
-    "lng": -78.7499626
-  },
-  {
     "id": 74,
     "type": "Contractor",
     "name": "Baker Roofing",
@@ -324,7 +309,7 @@
     "lng": -77.5416589
   },
   {
-    "id": 107,
+    "id": 106,
     "type": "Contractor",
     "name": "C.L. Wright Roofing Inc.",
     "logo": "",
@@ -339,7 +324,7 @@
     "lng": -77.64719
   },
   {
-    "id": 104,
+    "id": 103,
     "type": "Contractor",
     "name": "CB Chandler Roofing",
     "logo": "",
@@ -618,7 +603,7 @@
     "lng": null
   },
   {
-    "id": 101,
+    "id": 100,
     "type": "Contractor",
     "name": "Gupton Sheet Metal, Inc.",
     "logo": "",
@@ -926,7 +911,7 @@
     "lng": -76.4578108
   },
   {
-    "id": 103,
+    "id": 102,
     "type": "Contractor",
     "name": "Northeast Contracting Company LLC",
     "logo": "",
@@ -1091,7 +1076,7 @@
     "lng": -76.6678629
   },
   {
-    "id": 99,
+    "id": 98,
     "type": "Contractor",
     "name": "Phoenix Roofing",
     "logo": "",
@@ -1268,7 +1253,7 @@
     "lng": -76.2446696
   },
   {
-    "id": 102,
+    "id": 101,
     "type": "Contractor",
     "name": "Roof Services a Tecta America Company, LLC",
     "logo": "",
@@ -1328,7 +1313,7 @@
     "lng": -121.6432333
   },
   {
-    "id": 108,
+    "id": 107,
     "type": "Contractor",
     "name": "Roofing Innovations",
     "logo": "",
@@ -1414,7 +1399,7 @@
     "lng": -77.6779285
   },
   {
-    "id": 100,
+    "id": 99,
     "type": "Contractor",
     "name": "Skyline Roofing and Contracting",
     "logo": "",
@@ -1443,7 +1428,7 @@
     "lng": null
   },
   {
-    "id": 105,
+    "id": 104,
     "type": "Distributor & Manufacturer",
     "name": "SRS Building Products",
     "logo": "",
@@ -1604,7 +1589,7 @@
     "lng": -76.7059623
   },
   {
-    "id": 106,
+    "id": 105,
     "type": "Contractor",
     "name": "Woodel Roof Systems, Inc.",
     "logo": "",
