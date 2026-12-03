@@ -394,5 +394,9 @@
   "Mechanicsville, VA": {
     "lat": 37.627722,
     "lng": -77.3538176
+  },
+  "1755 West Rd, Chesapeake, VA 23323": {
+    "lat": 36.6674975,
+    "lng": -76.329785
   }
 }
