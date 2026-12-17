@@ -15,7 +15,7 @@
     "lng": null
   },
   {
-    "id": 98,
+    "id": 99,
     "type": "Distributor & Manufacturer",
     "name": "ABC Supply Company, Inc.",
     "logo": "",
@@ -47,7 +47,7 @@
     "lng": -77.3538176
   },
   {
-    "id": 90,
+    "id": 91,
     "type": "Distributor & Manufacturer",
     "name": "Aerial Metals",
     "logo": "",
@@ -62,7 +62,7 @@
     "lng": -76.2240822
   },
   {
-    "id": 96,
+    "id": 97,
     "type": "Contractor",
     "name": "Alexandria Roofing Co., Inc.",
     "logo": "",
@@ -77,7 +77,7 @@
     "lng": null
   },
   {
-    "id": 65,
+    "id": 66,
     "type": "Contractor",
     "name": "Alonzo Ours Construction, Inc.",
     "logo": "",
@@ -94,7 +94,7 @@
     "lng": -77.5572575
   },
   {
-    "id": 57,
+    "id": 58,
     "type": "Distributor & Manufacturer",
     "name": "American WeatherStar",
     "logo": "",
@@ -127,7 +127,7 @@
     "lng": -76.297699
   },
   {
-    "id": 94,
+    "id": 95,
     "type": "Distributor & Manufacturer",
     "name": "Ascent Building Solutions - GAF",
     "logo": "",
@@ -157,7 +157,7 @@
     "lng": -79.1686446
   },
   {
-    "id": 75,
+    "id": 76,
     "type": "Contractor",
     "name": "Baker Roofing",
     "logo": "",
@@ -190,7 +190,7 @@
     "lng": -76.2490345
   },
   {
-    "id": 70,
+    "id": 71,
     "type": "Contractor",
     "name": "Better View Roofing and Siding",
     "logo": "",
@@ -261,7 +261,7 @@
     "lng": null
   },
   {
-    "id": 64,
+    "id": 65,
     "type": "Contractor",
     "name": "Brown Brothers Roofing, Inc.",
     "logo": "",
@@ -294,7 +294,7 @@
     "lng": -77.5416589
   },
   {
-    "id": 107,
+    "id": 108,
     "type": "Contractor",
     "name": "C.L. Wright Roofing Inc.",
     "logo": "",
@@ -309,7 +309,7 @@
     "lng": -77.64719
   },
   {
-    "id": 104,
+    "id": 105,
     "type": "Contractor",
     "name": "CB Chandler Roofing",
     "logo": "",
@@ -324,7 +324,24 @@
     "lng": -77.5041971
   },
   {
-    "id": 59,
+    "id": 57,
+    "type": "Distributor & Manufacturer",
+    "name": "Certainteed",
+    "logo": "",
+    "phone": "(804) 857-7946",
+    "website": "https://www.certainteed.com/products/residential-roofing-products",
+    "serviceArea": [
+      "Greater Richmond Area",
+      "Tidewater",
+      "Southwest"
+    ],
+    "city": "Midlothian",
+    "description": "Roofing Products Manufacturer",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": 60,
     "type": "Contractor",
     "name": "Chase Roofing",
     "logo": "",
@@ -432,7 +449,7 @@
     "lng": -77.4906136
   },
   {
-    "id": 79,
+    "id": 80,
     "type": "Distributor & Manufacturer",
     "name": "DaVinci Roofscapes",
     "logo": "",
@@ -497,7 +514,7 @@
     "lng": null
   },
   {
-    "id": 73,
+    "id": 74,
     "type": "Distributor & Manufacturer",
     "name": "Diamond P Building Products (Duro-Last Roofing)",
     "logo": "",
@@ -513,7 +530,7 @@
     "lng": -78.9670683
   },
   {
-    "id": 89,
+    "id": 90,
     "type": "Contractor",
     "name": "DreamHome Remodeling, Inc.",
     "logo": "",
@@ -558,7 +575,7 @@
     "lng": -80.8193519
   },
   {
-    "id": 82,
+    "id": 83,
     "type": "Distributor & Manufacturer",
     "name": "Englert Inc",
     "logo": "",
@@ -573,7 +590,7 @@
     "lng": -74.406419
   },
   {
-    "id": 63,
+    "id": 64,
     "type": "Distributor & Manufacturer",
     "name": "Epilay Roofing Underlayments",
     "logo": "",
@@ -619,7 +636,7 @@
     "lng": null
   },
   {
-    "id": 101,
+    "id": 102,
     "type": "Contractor",
     "name": "Gupton Sheet Metal, Inc.",
     "logo": "",
@@ -695,7 +712,7 @@
     "lng": null
   },
   {
-    "id": 93,
+    "id": 94,
     "type": "Contractor",
     "name": "Hertless Brothers Roofing, Inc.",
     "logo": "",
@@ -743,7 +760,7 @@
     "lng": null
   },
   {
-    "id": 66,
+    "id": 67,
     "type": "Contractor",
     "name": "International Roofing Corp.",
     "logo": "",
@@ -760,7 +777,7 @@
     "lng": -77.4136929
   },
   {
-    "id": 62,
+    "id": 63,
     "type": "Contractor",
     "name": "J.D. Miles & Sons, Inc.",
     "logo": "",
@@ -775,7 +792,7 @@
     "lng": -76.2769162
   },
   {
-    "id": 80,
+    "id": 81,
     "type": "Contractor",
     "name": "J.R. Roofing & Siding Co., Inc.",
     "logo": "",
@@ -790,7 +807,7 @@
     "lng": null
   },
   {
-    "id": 85,
+    "id": 86,
     "type": "Contractor",
     "name": "James Ryland Contractor",
     "logo": "",
@@ -805,7 +822,7 @@
     "lng": -77.4205317
   },
   {
-    "id": 91,
+    "id": 92,
     "type": "Contractor",
     "name": "Katchmark Construction, Inc",
     "logo": "",
@@ -821,7 +838,7 @@
     "lng": -76.2321141
   },
   {
-    "id": 72,
+    "id": 73,
     "type": "Contractor",
     "name": "Kevin Parker Roofing Contractor, Inc.",
     "logo": "",
@@ -836,7 +853,7 @@
     "lng": null
   },
   {
-    "id": 69,
+    "id": 70,
     "type": "Contractor",
     "name": "Kyro Builders LLC",
     "logo": "",
@@ -866,7 +883,7 @@
     "lng": -77.7158753
   },
   {
-    "id": 74,
+    "id": 75,
     "type": "Distributor & Manufacturer",
     "name": "Mid-Atlantic Roofing Supply",
     "logo": "",
@@ -881,7 +898,7 @@
     "lng": -76.2430297
   },
   {
-    "id": 60,
+    "id": 61,
     "type": "Consultant & Design Professional",
     "name": "Monarch Consulting Services, LLC",
     "logo": "",
@@ -927,7 +944,7 @@
     "lng": -76.4578108
   },
   {
-    "id": 103,
+    "id": 104,
     "type": "Contractor",
     "name": "Northeast Contracting Company LLC",
     "logo": "",
@@ -972,7 +989,7 @@
     "lng": null
   },
   {
-    "id": 84,
+    "id": 85,
     "type": "Distributor & Manufacturer",
     "name": "Old Dominion Sales Group",
     "logo": "",
@@ -987,7 +1004,7 @@
     "lng": null
   },
   {
-    "id": 61,
+    "id": 62,
     "type": "Associate Professional",
     "name": "On Deck Marketing",
     "logo": "",
@@ -1002,7 +1019,7 @@
     "lng": -78.8891896
   },
   {
-    "id": 95,
+    "id": 96,
     "type": "Distributor & Manufacturer",
     "name": "Owens Corning",
     "logo": "",
@@ -1017,7 +1034,7 @@
     "lng": null
   },
   {
-    "id": 71,
+    "id": 72,
     "type": "Contractor",
     "name": "Painter Roofing & Construction",
     "logo": "",
@@ -1032,7 +1049,7 @@
     "lng": -77.1197901
   },
   {
-    "id": 92,
+    "id": 93,
     "type": "Contractor",
     "name": "Paramount Builders, Inc.",
     "logo": "",
@@ -1092,7 +1109,7 @@
     "lng": -76.6678629
   },
   {
-    "id": 99,
+    "id": 100,
     "type": "Contractor",
     "name": "Phoenix Roofing",
     "logo": "",
@@ -1105,7 +1122,7 @@
     "lng": -77.4135183
   },
   {
-    "id": 77,
+    "id": 78,
     "type": "Contractor",
     "name": "Pond Roofing",
     "logo": "",
@@ -1135,7 +1152,7 @@
     "lng": -76.2396874
   },
   {
-    "id": 76,
+    "id": 77,
     "type": "Contractor",
     "name": "Preston Roofing Inc.",
     "logo": "",
@@ -1150,7 +1167,7 @@
     "lng": null
   },
   {
-    "id": 81,
+    "id": 82,
     "type": "Contractor",
     "name": "Quality Enterprises, Inc.",
     "logo": "",
@@ -1193,7 +1210,7 @@
     "lng": -77.4605399
   },
   {
-    "id": 67,
+    "id": 68,
     "type": "Contractor",
     "name": "Red Tail Construction, Inc",
     "logo": "",
@@ -1239,7 +1256,7 @@
     "lng": null
   },
   {
-    "id": 78,
+    "id": 79,
     "type": "Contractor",
     "name": "Reitzel Home Improvement, Inc.",
     "logo": "",
@@ -1269,7 +1286,7 @@
     "lng": -76.2446696
   },
   {
-    "id": 102,
+    "id": 103,
     "type": "Contractor",
     "name": "Roof Services a Tecta America Company, LLC",
     "logo": "",
@@ -1285,7 +1302,7 @@
     "lng": null
   },
   {
-    "id": 68,
+    "id": 69,
     "type": "Contractor",
     "name": "Roof Systems of Virginia Inc.",
     "logo": "",
@@ -1329,7 +1346,7 @@
     "lng": -121.6432333
   },
   {
-    "id": 108,
+    "id": 109,
     "type": "Contractor",
     "name": "Roofing Innovations",
     "logo": "",
@@ -1374,7 +1391,7 @@
     "lng": -76.290767
   },
   {
-    "id": 83,
+    "id": 84,
     "type": "Contractor",
     "name": "Row Mic Construction Inc",
     "logo": "",
@@ -1389,7 +1406,7 @@
     "lng": -77.093692
   },
   {
-    "id": 86,
+    "id": 87,
     "type": "Distributor & Manufacturer",
     "name": "Safren Sales",
     "logo": "",
@@ -1402,7 +1419,7 @@
     "lng": -78.0317541
   },
   {
-    "id": 87,
+    "id": 88,
     "type": "Distributor & Manufacturer",
     "name": "Sansbury & Associates LLC",
     "logo": "",
@@ -1415,7 +1432,7 @@
     "lng": -77.6779285
   },
   {
-    "id": 100,
+    "id": 101,
     "type": "Contractor",
     "name": "Skyline Roofing and Contracting",
     "logo": "",
@@ -1444,7 +1461,7 @@
     "lng": null
   },
   {
-    "id": 105,
+    "id": 106,
     "type": "Distributor & Manufacturer",
     "name": "SRS Building Products",
     "logo": "",
@@ -1472,7 +1489,7 @@
     "lng": -76.2334103
   },
   {
-    "id": 97,
+    "id": 98,
     "type": "Contractor",
     "name": "Stublen Roofing",
     "logo": "",
@@ -1530,7 +1547,7 @@
     "lng": null
   },
   {
-    "id": 88,
+    "id": 89,
     "type": "Contractor",
     "name": "TST Roofing & Glazing",
     "logo": "",
@@ -1560,7 +1577,7 @@
     "lng": null
   },
   {
-    "id": 58,
+    "id": 59,
     "type": "Contractor",
     "name": "Valley Roofing",
     "logo": "",
@@ -1605,7 +1622,7 @@
     "lng": -76.7059623
   },
   {
-    "id": 106,
+    "id": 107,
     "type": "Contractor",
     "name": "Woodel Roof Systems, Inc.",
     "logo": "",
